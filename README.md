@@ -1,115 +1,33 @@
-<div align="center">
-
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · vanshik02</sub></p>
-<h1>Vanshik Jain</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
-
-<p><a href="https://github.com/vanshik02">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/179949148?v=4" width="180" alt="Vanshik Jain GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
-
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HTML · Dart · C++</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>11 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>79 contributions · 16 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Building useful software and sharing the work in public.</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>11</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>79</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>3</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vanshik02"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=vanshik02&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179949148%3Fv%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=vanshik02&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179949148%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Vanshik Jain GitHub proof metrics" />
-</picture></a>
+<p>
+  <a href="https://github.com/vanshik02">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=vanshik02&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179949148%3Fv%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=vanshik02&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179949148%3Fv%3D4&amp;mode=light" alt="vanshik02 — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
 </p>
 
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=vanshik02&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179949148%3Fv%3D4&repos=vanshik02%2FVanshik02%2Cvanshik02%2FSecureStream%2Cvanshik02%2FICSC2027%2Cvanshik02%2FRailRescue&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=vanshik02&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179949148%3Fv%3D4&repos=vanshik02%2FVanshik02%2Cvanshik02%2FSecureStream%2Cvanshik02%2FICSC2027%2Cvanshik02%2FRailRescue&v=recruiter-projects-1&mode=dark" width="100%" alt="Vanshik Jain selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/Vanshik02/Vanshik02">Vanshik02</a></h3>
-<p>A selected public project.</p>
-<p><sub>⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/Vanshik02/Vanshik02">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Vanshik02/SecureStream">SecureStream</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Vanshik02/ICSC2027">ICSC2027</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Vanshik02/RailRescue">RailRescue</a></h3><p>SIH project(internal)</p><p><sub>Open source · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=vanshik02&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179949148%3Fv%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=vanshik02&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179949148%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Vanshik Jain technology stack" />
-</picture>
+<p>
+  <a href="https://github.com/vanshik02"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=vanshik02&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=vanshik02&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@vanshik02" height="32"></picture></a>
+  <a href="https://github.com/Vanshik02/SecureStream"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=vanshik02&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=SecureStream&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=vanshik02&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=SecureStream&amp;mode=light" alt="SecureStream" height="32"></picture></a>
+  <a href="https://github.com/vanshik02?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=vanshik02&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=vanshik02&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>29% of public code</sub></td>
-<td width="20%" align="center"><strong>Dart</strong><br /><sub>24% of public code</sub></td>
-<td width="20%" align="center"><strong>C++</strong><br /><sub>13% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>12% of public code</sub></td>
-<td width="20%" align="center"><strong>C</strong><br /><sub>11% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=vanshik02&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179949148%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=vanshik02&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179949148%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Vanshik Jain contribution activity" />
-</picture>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=vanshik02&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=vanshik02&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
 </p>
 
-<hr />
+<p>
+  <a href="https://github.com/Vanshik02/SecureStream"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=vanshik02&amp;skin=blueprint-cad&amp;i=0&amp;r=SecureStream&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=vanshik02&amp;skin=blueprint-cad&amp;i=0&amp;r=SecureStream&amp;mode=light" alt="SecureStream" width="49%"></picture></a>&nbsp;<a href="https://github.com/Vanshik02/ICSC2027"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=vanshik02&amp;skin=blueprint-cad&amp;i=1&amp;r=ICSC2027&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=vanshik02&amp;skin=blueprint-cad&amp;i=1&amp;r=ICSC2027&amp;mode=light" alt="ICSC2027" width="49%"></picture></a>
+</p>
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/vanshik02">GitHub</a></td>
-</tr>
-</table>
+<p>
+  <a href="https://github.com/Vanshik02/RailRescue"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=vanshik02&amp;skin=blueprint-cad&amp;i=2&amp;r=RailRescue&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=vanshik02&amp;skin=blueprint-cad&amp;i=2&amp;r=RailRescue&amp;mode=light" alt="RailRescue" width="49%"></picture></a>&nbsp;<a href="https://github.com/Vanshik02/system-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=vanshik02&amp;skin=blueprint-cad&amp;i=3&amp;r=system-monitor&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=vanshik02&amp;skin=blueprint-cad&amp;i=3&amp;r=system-monitor&amp;mode=light" alt="system-monitor" width="49%"></picture></a>
+</p>
 
-<p align="center"><sub>Vanshik Jain · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vanshik02">GitSkins</a></sub></p>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=vanshik02&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=vanshik02&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
+
+<p>
+  <a href="https://github.com/vanshik02"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=vanshik02&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=vanshik02&amp;skin=blueprint-cad&amp;mode=light" alt="vanshik02's contribution space shooter" width="100%"></picture></a>
+</p>
+
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
